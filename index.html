@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Fadil</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eeeeee;
+    color: #333;
+    padding: 30px 15px;
+}
+
+.cv {
+    width: 850px;
+    min-height: 1100px;
+    margin: auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    box-shadow: 0 8px 35px rgba(0,0,0,0.15);
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: #f1f1f1;
+    padding: 40px 28px;
+}
+
+.profile {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    display: block;
+    margin: 0 auto 30px;
+}
+
+/* PROFILE PHOTO:
+   Ganti foto-profil.jpg dengan nama file foto kamu.
+*/
+
+.sidebar h3 {
+    background: #333;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    padding: 9px;
+    border-radius: 20px;
+    margin: 25px 0 15px;
+    letter-spacing: 1px;
+}
+
+.contact p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.contact a {
+    color: #333;
+    text-decoration: none;
+}
+
+.education-item {
+    margin-bottom: 18px;
+}
+
+.education-item h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.education-item p {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #666;
+}
+
+.skill-list {
+    list-style: none;
+}
+
+.skill-list li {
+    font-size: 11px;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* MAIN CONTENT */
+.main {
+    padding: 65px 35px 40px;
+}
+
+.header {
+    margin-bottom: 45px;
+}
+
+.header h1 {
+    font-size: 43px;
+    color: #292929;
+    letter-spacing: -1px;
+}
+
+.header h2 {
+    font-size: 19px;
+    font-weight: 400;
+    color: #777;
+    margin-top: 3px;
+}
+
+.header .line {
+    width: 65px;
+    height: 4px;
+    background: #333;
+    margin-top: 15px;
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #555;
+    text-align: justify;
+}
+
+.experience {
+    margin-bottom: 25px;
+}
+
+.experience h4 {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.experience .date {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.experience p {
+    font-size: 11px;
+}
+
+.tag {
+    display: inline-block;
+    background: #eeeeee;
+    color: #333;
+    padding: 7px 10px;
+    font-size: 10px;
+    border-radius: 4px;
+    margin: 3px;
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 10px;
+    color: #999;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .cv {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px 25px;
+    }
+
+    .main {
+        padding: 35px 25px;
+    }
+
+    .header h1 {
+        font-size: 36px;
+    }
+}
+
+/* PRINT / PDF */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .cv {
+        width: 100%;
+        box-shadow: none;
+        min-height: 100vh;
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <!-- FOTO PROFIL -->
+        <img
+            src="foto-profil.jpg"
+            alt="Foto Profil Fadil"
+            class="profile"
+        >
+
+        <h3>KONTAK</h3>
+
+        <div class="contact">
+            <p>✉ Email:<br>
+                <a href="mailto:dilganteng0804@gmail.com">
+                dilganteng0804@gmail.com
+                </a>
+            </p>
+
+            <p>☎ Telepon:<br>
+                <a href="tel:+6285814240629">
+                +62 858-1424-0629
+                </a>
+            </p>
+
+            <p>📍 Indonesia</p>
+        </div>
+
+        <h3>PENDIDIKAN</h3>
+
+        <div class="education-item">
+            <h4>SMK BM3</h4>
+            <p>2025 – Sekarang</p>
+            <p>Sekolah Menengah Kejuruan</p>
+        </div>
+
+        <h3>SOFT SKILLS</h3>
+
+        <ul class="skill-list">
+            <li>Komunikasi</li>
+            <li>Kerja Sama Tim</li>
+            <li>Berpikir Kreatif</li>
+            <li>Problem Solving</li>
+            <li>Manajemen Waktu</li>
+            <li>Adaptasi</li>
+        </ul>
+
+        <h3>BAHASA</h3>
+
+        <ul class="skill-list">
+            <li>Bahasa Indonesia</li>
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="header">
+            <h1>FADIL</h1>
+            <h2>IT & NETWORKING ENTHUSIAST</h2>
+            <div class="line"></div>
+        </header>
+
+        <section class="section">
+            <h3 class="section-title">PROFIL SINGKAT</h3>
+
+            <p>
+                Saya merupakan siswa SMK BM3 yang memiliki minat
+                di bidang teknologi informasi, khususnya jaringan
+                komputer, konfigurasi MikroTik, hardware komputer,
+                dan pengembangan web. Saya memiliki semangat untuk
+                terus belajar, mengembangkan kemampuan teknis,
+                serta menambah pengalaman di bidang IT dan
+                networking.
+            </p>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">PENDIDIKAN</h3>
+
+            <div class="experience">
+                <h4>SMK BM3</h4>
+                <div class="date">2025 – Sekarang</div>
+                <p>
+                    Menempuh pendidikan Sekolah Menengah Kejuruan
+                    dengan ketertarikan pada teknologi informasi
+                    dan jaringan komputer.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">KEAHLIAN TEKNIS</h3>
+
+            <div class="experience">
+                <h4>Networking</h4>
+                <p>
+                    Konfigurasi MikroTik, routing, WiFi,
+                    dasar jaringan komputer, dan instalasi jaringan.
+                </p>
+            </div>
+
+            <div class="experience">
+                <h4>Hardware & Operating System</h4>
+                <p>
+                    Pengenalan dan penanganan hardware komputer
+                    serta penggunaan sistem operasi Linux.
+                </p>
+            </div>
+
+            <div class="experience">
+                <h4>Web Development</h4>
+                <p>
+                    HTML dan dasar pembuatan halaman website.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">DAFTAR SKILL</h3>
+
+            <span class="tag">MikroTik</span>
+            <span class="tag">Hardware Komputer</span>
+            <span class="tag">HTML</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Routing</span>
+            <span class="tag">WiFi</span>
+            <span class="tag">Computer Networking</span>
+            <span class="tag">Network Installation</span>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">TUJUAN KARIER</h3>
+
+            <p>
+                Terus mengembangkan kemampuan di bidang IT,
+                khususnya networking dan infrastruktur jaringan,
+                serta mendapatkan kesempatan untuk belajar dan
+                memperoleh pengalaman di lingkungan kerja profesional.
+            </p>
+        </section>
+
+        <div class="footer">
+            CURRICULUM VITAE — FADIL
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
